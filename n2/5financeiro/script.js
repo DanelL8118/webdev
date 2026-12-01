@@ -1,0 +1,5 @@
+valorVec =;
+valorEnt =;
+parcela =;
+resultado =;
+

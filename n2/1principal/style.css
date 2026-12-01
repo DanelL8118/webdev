@@ -1,0 +1,64 @@
+/* Identidade visual: #1A1A1D (principal), #4E4E50 (letras?), #6F2232 (traços), #950740 (contornos), #C3073F (forte) */
+
+body {
+    
+    font-family: 'Times New Roman', Times, serif;
+    background-color:black;
+    color: white;
+}
+
+#cabecario {
+
+    background-color: #1A1A1D;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 40px;
+    font-size: 20px;
+}
+
+.navegacao {
+
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    gap: 30px;
+    position: absolute;
+    left: 40%;
+
+}
+
+#title1 {
+
+    font-weight: bold;
+    margin: 0;
+    font-size: 30px;
+}
+
+#motors {
+
+    color: red;
+}
+
+#title2 {
+
+    margin: 0;
+    top: 50;
+    left: 0;
+    padding: 150px 1250px 70px 100px;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+#subtitle2 {
+
+    margin: 0;
+    padding: 0 1250px 70px 100px;
+    font-size: 25px;
+    font-weight: bold;
+
+}
